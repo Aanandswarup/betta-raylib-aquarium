@@ -1,0 +1,13 @@
+# Local portable toolchain & compiled outputs
+deps/
+*.exe
+*.o
+*.obj
+*.log
+stdout.log
+stderr.log
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
